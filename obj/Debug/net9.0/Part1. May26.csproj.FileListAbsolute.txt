@@ -1,0 +1,15 @@
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/bin/Debug/net9.0/Part1. May26
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/bin/Debug/net9.0/Part1. May26.deps.json
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/bin/Debug/net9.0/Part1. May26.runtimeconfig.json
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/bin/Debug/net9.0/Part1. May26.dll
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/bin/Debug/net9.0/Part1. May26.pdb
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.AssemblyInfoInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.AssemblyInfo.cs
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.csproj.CoreCompileInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.sourcelink.json
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.dll
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/refint/Part1. May26.dll
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.pdb
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/Part1. May26.genruntimeconfig.cache
+/Users/oohashishunatsu/Desktop/Summer/1415/intro-to-git-AyakaOhashi/Part1. May26/obj/Debug/net9.0/ref/Part1. May26.dll
